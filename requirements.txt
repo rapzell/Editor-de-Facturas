@@ -1,0 +1,4 @@
+reportlab
+pypdf
+python-docx
+docx2pdf

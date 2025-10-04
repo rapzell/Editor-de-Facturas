@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.env.*
+
+# Logs
+*.log
+invoice_app.log
+
+# Local state
+last_invoice_number.txt
+
+# Build artifacts (PyInstaller)
+build/
+dist/
+*.spec
+
+# Backups and temp files
+*.bak
+*.bak.py
+*.bak.*
+backup_*/
+~$*
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Office temporaries
+~$*.docx
+~$*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# Generated PDFs and temp DOCX
+*.pdf
+temp_*.docx
